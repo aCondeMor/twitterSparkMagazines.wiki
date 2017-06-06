@@ -98,4 +98,6 @@ When we are going to distribute the magazine, we will stop the streaming process
 As most of the tweets are without geo position and we neither have the geo position for the selling points, we have generate (Madrid aprox. ones) with a random process.
 you can use [Json Data Generator](https://github.com/acesinc/json-data-generator) or creating your own one.
 
+Starting spark streaming code:
 
+`/<spark-path>/bin/spark-submit --jars /<spark-path>/lib/spark-streaming-kafka-assembly_2.10-1.6.2.jar /<user-path>/PycharmProjects/Twitter/streaming.py`
