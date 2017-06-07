@@ -5,7 +5,7 @@ The idea of this project is to use the twitter geolocalized that are talking of 
 
 # Setup
 
-For the project we will use: Flume, Hadoop, Kafka & Zookeeper, Spark (Streaming and Batch), Hive and Tableu.
+For the project we will use: Flume, Hadoop, Kafka & Zookeeper, Spark (Streaming and Batch) and Carto.
 
 # First Steps
 
@@ -101,3 +101,7 @@ you can use [Json Data Generator](https://github.com/acesinc/json-data-generator
 Starting spark streaming code:
 
 `/<spark-path>/bin/spark-submit --jars /<spark-path>/lib/spark-streaming-kafka-assembly_2.10-1.6.2.jar /<user-path>/PycharmProjects/Twitter/streaming.py`
+
+-#Carto
+Finally in the Spark batch code we save the info of all the twitter points and the info of the new selling points in two csv files, and with these two files we generate a map with Carto
+
