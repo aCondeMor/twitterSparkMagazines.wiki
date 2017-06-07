@@ -102,6 +102,7 @@ Starting spark streaming code:
 
 `/<spark-path>/bin/spark-submit --jars /<spark-path>/lib/spark-streaming-kafka-assembly_2.10-1.6.2.jar /<user-path>/PycharmProjects/Twitter/streaming.py`
 
--#Carto
+- # Carto
+
 Finally in the Spark batch code we save the info of all the twitter points and the info of the new selling points in two csv files, and with these two files we generate a map with Carto
 
